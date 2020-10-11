@@ -1,0 +1,20 @@
+Two type of routing in WebApi
+# Conventional Routing
+# Attribute Routing
+
+**////////Conventional Routing////**
+
+ Under the {{{WebApiConfig }}}we can see our default route.
+
+{{{ config.Routes}}} is a route table.
+
+The "DefaultApi" route is added in the route table using {{{MapHttpRoute()}}}
+
+we can defined a **Multiple **Routes also
+
+**First route** will be executed first before the Default Route. If first route doesn't match then it goes to the second route
+
+**Attribute Routing**
+
+Attribute route is used the Route attribute before the controller or method
+
