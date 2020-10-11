@@ -18,3 +18,7 @@ we can defined a **Multiple **Routes also
 
 Attribute route is used the Route attribute before the controller or method
 
+**Register Routes**
+
+Now, after configuring all the routes in the {{{RouteConfig }}}class, you need to register it in the {{{Application_Start()}}} event in the {{{Global.asax}}} so that it includes all your routes into the RouteTable.
+
